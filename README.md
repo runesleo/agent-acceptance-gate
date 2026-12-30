@@ -168,3 +168,7 @@ Do not proceed without explicit Leo approval for:
 - ASP listing submission;
 - OKX.AI terms / price / payment terms;
 - push / deploy / public publish of any related website asset.
+
+## Roadmap
+
+Use same-version examples to distinguish missing evidence from failed acceptance. Consider automated revision suggestions only after an independent repeat check.
